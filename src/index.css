@@ -8,44 +8,45 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 215 25% 15%;
+    --background: 215 30% 8%;
+    --foreground: 0 0% 95%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 215 25% 15%;
+    --card: 215 25% 12%;
+    --card-foreground: 0 0% 95%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 15%;
+    --popover: 215 25% 12%;
+    --popover-foreground: 0 0% 95%;
 
     --primary: 217 91% 60%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 215 25% 15%;
+    --secondary: 215 20% 18%;
+    --secondary-foreground: 0 0% 95%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 20% 50%;
+    --muted: 215 20% 18%;
+    --muted-foreground: 215 20% 60%;
 
-    --accent: 217 91% 60%;
+    --accent: 200 100% 50%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
+    --border: 215 20% 20%;
+    --input: 215 20% 20%;
     --ring: 217 91% 60%;
 
     --radius: 0.75rem;
     
     /* Custom tokens */
-    --charcoal: 215 25% 15%;
-    --charcoal-light: 215 20% 25%;
-    --blue-light: 210 100% 95%;
-    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(220 85% 50%));
-    --gradient-hero: linear-gradient(180deg, hsl(217 91% 60% / 0.1) 0%, hsl(0 0% 100%) 100%);
-    --shadow-card: 0 4px 20px hsl(217 91% 60% / 0.1);
-    --shadow-hover: 0 8px 30px hsl(217 91% 60% / 0.2);
+    --charcoal: 215 30% 10%;
+    --charcoal-light: 215 25% 15%;
+    --blue-light: 217 91% 15%;
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(200 100% 50%));
+    --gradient-hero: linear-gradient(180deg, hsl(217 91% 30% / 0.3) 0%, hsl(215 30% 8%) 100%);
+    --shadow-card: 0 8px 32px hsl(217 91% 60% / 0.2);
+    --shadow-hover: 0 16px 48px hsl(217 91% 60% / 0.4);
+    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.3);
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --sidebar-background: 0 0% 98%;
@@ -73,37 +74,37 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 215 25% 10%;
+    --background: 215 30% 5%;
     --foreground: 0 0% 98%;
 
-    --card: 215 25% 15%;
+    --card: 215 25% 10%;
     --card-foreground: 0 0% 98%;
 
-    --popover: 215 25% 15%;
+    --popover: 215 25% 10%;
     --popover-foreground: 0 0% 98%;
 
     --primary: 217 91% 60%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 215 20% 20%;
+    --secondary: 215 20% 15%;
     --secondary-foreground: 0 0% 98%;
 
-    --muted: 215 20% 20%;
+    --muted: 215 20% 15%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 217 91% 60%;
+    --accent: 200 100% 50%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 215 20% 25%;
-    --input: 215 20% 25%;
+    --border: 215 20% 18%;
+    --input: 215 20% 18%;
     --ring: 217 91% 60%;
     
-    --charcoal: 215 25% 15%;
-    --charcoal-light: 215 20% 25%;
-    --blue-light: 217 91% 20%;
+    --charcoal: 215 30% 8%;
+    --charcoal-light: 215 25% 12%;
+    --blue-light: 217 91% 18%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
