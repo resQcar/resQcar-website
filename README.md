@@ -84,7 +84,7 @@ This project includes the **marketing page**, **Flutter mobile UI**, **Spring Bo
 - **Imanjith Waniganayaka**
 - **Shehan Joel Peiris**
 - **Shevon Tharaka**
-- **J.S.K.Jayarathne**
+- **Supuni Jayarathne**
 - **Devindi Nethmini Rathuge**  
 - **Sharinda Nicol**
 
