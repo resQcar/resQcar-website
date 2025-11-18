@@ -1,73 +1,88 @@
-# Welcome to your Lovable project
+Mechanic-On-Demand — Marketing Page 🚗✨
 
-## Project info
+**Overview**
+This repository contains the official Marketing Page for the Mechanic-On-Demand mobile application.
+It serves as the public landing page that introduces the concept, explains key features, and showcases the service vision. The page is still in an ongoing development stage, with future enhancements planned. 🛠️
 
-**URL**: https://lovable.dev/projects/c96fed93-f0ac-4025-9da2-8004dacc7b71
+**Current Features ⭐**
+Modern UI Layout 
+  Clean hero banner with a strong headline and supporting text
+  Simple navigation bar
+  Clearly separated sections for easy scrolling and readability
 
-## How can I edit this code?
+**Feature Highlights Section**
+The marketing page includes a structured overview of the core app capabilities:
+  🔧 On-demand mechanics
+  🚨 Roadside assistance
+  🚚 Tow truck service
+  📍 Real-time location-based support
+  🛒 Garage and spare-parts accessibility
 
-There are several ways of editing your application.
+Each feature is represented through visually balanced cards and subtle hover styling.
 
-**Use Lovable**
+**How-It-Works Section 🔄**
+A simplified step-by-step explanation of how users interact with the mobile app:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/c96fed93-f0ac-4025-9da2-8004dacc7b71) and start prompting.
+📲 Make a request
 
-Changes made via Lovable will be committed automatically to this repo.
+👨‍🔧 Get connected with the nearest mechanic
 
-**Use your preferred IDE**
+🛰️ Track the service in real-time
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+🚘 Receive assistance on-site
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Team Section 👥**
 
-Follow these steps:
+A professionally displayed team row showcasing the members behind the development of the Mechanic-On-Demand system.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+**Footer (In Progress) 📌**
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+A basic footer layout currently exists.
+Contact details, social links, and additional navigation elements will be added soon.
 
-# Step 3: Install the necessary dependencies.
-npm i
+**Upcoming Additions (Work in Progress) 🧱**
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+📱 Mobile app interface screenshots
 
-**Edit a file directly in GitHub**
+✉️ Contact information section
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+🔗 Social media links
 
-**Use GitHub Codespaces**
+🎨 Enhanced visual transitions
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+**Technologies Used 🧰**
 
-## What technologies are used for this project?
+HTML5
 
-This project is built with:
+CSS3
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+JavaScript
 
-## How can I deploy this project?
+TypeScript
 
-Simply open [Lovable](https://lovable.dev/projects/c96fed93-f0ac-4025-9da2-8004dacc7b71) and click on Share -> Publish.
+**#Project Structure 📂**
 
-## Can I connect a custom domain to my Lovable project?
+marketing-page/
+│
+├── public/
+│   ├── images/
+│   └── assets/
+│
+├── src/
+│   ├── index.html
+│   ├── styles.css
+│   ├── script.js
+│   └── main.ts
+│
+└── README.md
 
-Yes, you can!
+**How to Run the Project ▶️**
+Clone or download the repository
+Open the index.html file in any web browser
+Ensure the public/ folder remains in the correct relative path
+No installation or server setup required
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+**Project Status 🚧**
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+The marketing page is actively being developed.
+The current version provides the branding foundation, with more visual improvements and informational content planned soon.
