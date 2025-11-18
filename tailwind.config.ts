@@ -85,10 +85,48 @@ export default {
             height: "0",
           },
         },
+        "float-3d": {
+          "0%, 100%": {
+            transform: "translateY(0px) rotateX(0deg) rotateY(0deg)",
+          },
+          "50%": {
+            transform: "translateY(-20px) rotateX(5deg) rotateY(5deg)",
+          },
+        },
+        "glow-pulse": {
+          "0%, 100%": {
+            boxShadow: "0 0 20px hsl(217 91% 60% / 0.3), 0 0 40px hsl(217 91% 60% / 0.1)",
+          },
+          "50%": {
+            boxShadow: "0 0 40px hsl(217 91% 60% / 0.6), 0 0 80px hsl(217 91% 60% / 0.3)",
+          },
+        },
+        "slide-up-3d": {
+          from: {
+            opacity: "0",
+            transform: "translateY(30px) rotateX(-10deg)",
+          },
+          to: {
+            opacity: "1",
+            transform: "translateY(0) rotateX(0deg)",
+          },
+        },
+        "rotate-3d": {
+          "0%": {
+            transform: "rotateY(0deg) rotateX(0deg)",
+          },
+          "100%": {
+            transform: "rotateY(360deg) rotateX(360deg)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "float-3d": "float-3d 6s ease-in-out infinite",
+        "glow-pulse": "glow-pulse 3s ease-in-out infinite",
+        "slide-up-3d": "slide-up-3d 0.6s ease-out",
+        "rotate-3d": "rotate-3d 20s linear infinite",
       },
     },
   },

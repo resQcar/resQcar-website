@@ -4,12 +4,21 @@ import heroMechanic from "@/assets/hero-mechanic.png";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-blue-light to-background">
-      {/* Animated background shapes */}
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-charcoal via-background to-charcoal-light">
+      {/* Animated 3D background shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-20 left-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-pulse delay-1000" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute top-20 left-10 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-glow-pulse" 
+             style={{ transform: "translate3d(0, 0, 0)" }} />
+        <div className="absolute bottom-20 right-10 w-[500px] h-[500px] bg-accent/20 rounded-full blur-3xl animate-glow-pulse" 
+             style={{ animationDelay: "1.5s", transform: "translate3d(0, 0, 0)" }} />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl animate-rotate-3d" />
+        
+        {/* Particle grid effect */}
+        <div className="absolute inset-0 opacity-20" 
+             style={{ 
+               backgroundImage: "radial-gradient(circle, hsl(217 91% 60% / 0.1) 1px, transparent 1px)",
+               backgroundSize: "50px 50px"
+             }} />
       </div>
 
       <div className="container mx-auto px-4 py-20 relative z-10">
@@ -65,23 +74,34 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right content - Hero image placeholder */}
-          <div className="relative animate-fade-in delay-300">
-            <div className="relative w-full h-[600px] flex items-center justify-center">
+          {/* Right content - Hero image with 3D effects */}
+          <div className="relative animate-slide-up-3d" style={{ animationDelay: "0.3s", perspective: "1000px" }}>
+            <div className="relative w-full h-[600px] flex items-center justify-center" style={{ transformStyle: "preserve-3d" }}>
               <img 
                 src={heroMechanic} 
                 alt="3D Mechanic and Vehicle Illustration" 
-                className="w-full h-full object-contain animate-float"
+                className="w-full h-full object-contain animate-float-3d drop-shadow-2xl"
+                style={{ filter: "drop-shadow(0 0 40px hsl(217 91% 60% / 0.3))" }}
               />
               
-              {/* Floating elements */}
-              <div className="absolute top-10 right-10 bg-card p-4 rounded-2xl shadow-card animate-bounce delay-500">
-                <div className="text-2xl font-bold text-primary">Fast</div>
+              {/* Floating 3D cards */}
+              <div className="absolute top-10 right-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-primary/20 animate-float-3d" 
+                   style={{ 
+                     animationDelay: "0.5s",
+                     transform: "translateZ(50px)",
+                     boxShadow: "0 20px 60px hsl(217 91% 60% / 0.4)"
+                   }}>
+                <div className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Fast</div>
                 <div className="text-sm text-muted-foreground">Response</div>
               </div>
               
-              <div className="absolute bottom-20 left-10 bg-card p-4 rounded-2xl shadow-card animate-bounce delay-700">
-                <div className="text-2xl font-bold text-primary">24/7</div>
+              <div className="absolute bottom-20 left-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-accent/20 animate-float-3d" 
+                   style={{ 
+                     animationDelay: "0.7s",
+                     transform: "translateZ(50px)",
+                     boxShadow: "0 20px 60px hsl(200 100% 50% / 0.4)"
+                   }}>
+                <div className="text-3xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">24/7</div>
                 <div className="text-sm text-muted-foreground">Support</div>
               </div>
             </div>

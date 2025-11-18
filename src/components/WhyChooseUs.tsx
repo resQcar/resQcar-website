@@ -31,11 +31,15 @@ const benefits = [
 
 const WhyChooseUs = () => {
   return (
-    <section className="py-24 bg-gradient-to-b from-muted/30 to-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in">
+    <section className="py-24 bg-gradient-to-b from-charcoal via-background to-charcoal-light relative overflow-hidden">
+      {/* Animated background elements */}
+      <div className="absolute top-1/4 left-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-glow-pulse" />
+      <div className="absolute bottom-1/4 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-glow-pulse" style={{ animationDelay: "1s" }} />
+      
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="text-center mb-16 animate-slide-up-3d">
           <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-            Why Choose <span className="text-primary">Us</span>
+            Why Choose <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Us</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             We're committed to providing the best vehicle assistance experience
@@ -43,39 +47,56 @@ const WhyChooseUs = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left: Illustration */}
-          <div className="relative animate-fade-in">
-            <div className="relative w-full h-[500px] bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl flex items-center justify-center overflow-hidden">
+          {/* Left: Illustration with 3D effect */}
+          <div className="relative animate-slide-up-3d" style={{ perspective: "1000px" }}>
+            <div className="relative w-full h-[500px] bg-gradient-to-br from-primary/20 to-accent/20 rounded-3xl flex items-center justify-center overflow-hidden backdrop-blur-xl border border-primary/20"
+                 style={{ 
+                   transformStyle: "preserve-3d",
+                   boxShadow: "0 20px 60px hsl(217 91% 60% / 0.3)"
+                 }}>
               <img 
                 src={mechanicWorking} 
                 alt="Mechanic Working on Vehicle" 
-                className="w-4/5 h-4/5 object-cover rounded-3xl"
+                className="w-4/5 h-4/5 object-cover rounded-3xl animate-float-3d"
+                style={{ filter: "drop-shadow(0 0 30px hsl(217 91% 60% / 0.4))" }}
               />
               
-              {/* Floating stats */}
-              <div className="absolute top-8 left-8 bg-card p-4 rounded-xl shadow-card animate-bounce">
-                <div className="text-3xl font-bold text-primary">98%</div>
+              {/* Floating 3D stats */}
+              <div className="absolute top-8 left-8 bg-card/90 backdrop-blur-xl p-6 rounded-2xl border border-primary/30 animate-float-3d"
+                   style={{ 
+                     animationDelay: "0.5s",
+                     boxShadow: "0 15px 40px hsl(217 91% 60% / 0.4)"
+                   }}>
+                <div className="text-4xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">98%</div>
                 <div className="text-sm text-muted-foreground">Satisfaction</div>
               </div>
               
-              <div className="absolute bottom-8 right-8 bg-card p-4 rounded-xl shadow-card animate-bounce delay-500">
-                <div className="text-3xl font-bold text-primary">15min</div>
+              <div className="absolute bottom-8 right-8 bg-card/90 backdrop-blur-xl p-6 rounded-2xl border border-accent/30 animate-float-3d"
+                   style={{ 
+                     animationDelay: "1s",
+                     boxShadow: "0 15px 40px hsl(200 100% 50% / 0.4)"
+                   }}>
+                <div className="text-4xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">15min</div>
                 <div className="text-sm text-muted-foreground">Avg Response</div>
               </div>
             </div>
           </div>
 
-          {/* Right: Benefits list */}
+          {/* Right: Benefits list with 3D cards */}
           <div className="space-y-6">
             {benefits.map((benefit, index) => (
               <div
                 key={index}
-                className="group flex gap-6 p-6 bg-card rounded-2xl shadow-card hover:shadow-hover transition-all duration-300 hover:-translate-x-2"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="group flex gap-6 p-6 bg-card/50 backdrop-blur-xl rounded-2xl border border-primary/10 hover:border-primary/30 hover:shadow-hover transition-all duration-500 hover:-translate-x-4 hover:scale-105"
+                style={{ 
+                  animationDelay: `${index * 100}ms`,
+                  boxShadow: "0 8px 32px hsl(217 91% 60% / 0.1)"
+                }}
               >
                 <div className="flex-shrink-0">
-                  <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
-                    <benefit.icon className="w-7 h-7 text-primary group-hover:text-white transition-colors duration-300" />
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center group-hover:from-primary group-hover:to-accent group-hover:scale-125 group-hover:rotate-12 transition-all duration-500"
+                       style={{ boxShadow: "0 8px 24px hsl(217 91% 60% / 0.2)" }}>
+                    <benefit.icon className="w-8 h-8 text-primary group-hover:text-white transition-colors duration-300" />
                   </div>
                 </div>
                 

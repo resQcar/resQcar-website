@@ -41,11 +41,18 @@ const features = [
 
 const Features = () => {
   return (
-    <section className="py-24 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16 animate-fade-in">
+    <section className="py-24 bg-gradient-to-b from-background via-charcoal to-background relative">
+      {/* Background grid */}
+      <div className="absolute inset-0 opacity-10" 
+           style={{ 
+             backgroundImage: "linear-gradient(hsl(217 91% 60% / 0.1) 1px, transparent 1px), linear-gradient(90deg, hsl(217 91% 60% / 0.1) 1px, transparent 1px)",
+             backgroundSize: "100px 100px"
+           }} />
+      
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="text-center mb-16 animate-slide-up-3d">
           <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-            Powerful <span className="text-primary">Features</span>
+            Powerful <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Features</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Everything you need for seamless vehicle assistance
@@ -56,16 +63,22 @@ const Features = () => {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="group relative bg-card rounded-2xl p-8 shadow-card hover:shadow-hover transition-all duration-500 hover:-translate-y-2 overflow-hidden"
-              style={{ animationDelay: `${index * 100}ms` }}
+              className="group relative bg-card/50 backdrop-blur-xl rounded-2xl p-8 border border-primary/10 hover:border-primary/30 transition-all duration-500 hover:-translate-y-4 hover:scale-105 overflow-hidden"
+              style={{ 
+                animationDelay: `${index * 100}ms`,
+                transformStyle: "preserve-3d",
+                boxShadow: "0 8px 32px hsl(217 91% 60% / 0.1)"
+              }}
             >
-              {/* Gradient background on hover */}
-              <div className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
+              {/* Glow effect on hover */}
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/0 to-accent/0 group-hover:from-primary/10 group-hover:to-accent/10 transition-all duration-500" />
+              <div className={`absolute inset-0 bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 blur-xl`} />
               
-              {/* Icon with gradient */}
-              <div className="relative">
-                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${feature.gradient} flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500`}>
-                  <feature.icon className="w-8 h-8 text-white" />
+              {/* Icon with 3D effect */}
+              <div className="relative" style={{ transform: "translateZ(20px)" }}>
+                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${feature.gradient} flex items-center justify-center mb-6 group-hover:scale-125 group-hover:rotate-12 transition-all duration-500 shadow-lg group-hover:shadow-2xl`}
+                     style={{ boxShadow: "0 10px 30px hsl(217 91% 60% / 0.3)" }}>
+                  <feature.icon className="w-8 h-8 text-white drop-shadow-lg" />
                 </div>
 
                 {/* Content */}
@@ -77,8 +90,8 @@ const Features = () => {
                 </p>
               </div>
 
-              {/* Decorative corner */}
-              <div className="absolute -bottom-8 -right-8 w-24 h-24 rounded-full bg-primary/5 group-hover:bg-primary/10 transition-colors duration-500" />
+              {/* Animated corner glow */}
+              <div className="absolute -bottom-8 -right-8 w-32 h-32 rounded-full bg-primary/10 group-hover:bg-primary/20 blur-2xl transition-all duration-500 group-hover:scale-150" />
             </div>
           ))}
         </div>
