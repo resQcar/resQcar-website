@@ -36,7 +36,7 @@ const AppPreview = () => {
               {/* Side phone 1 */}
               <div className="absolute left-0 top-1/2 -translate-y-1/2 w-[250px] h-[500px] bg-card rounded-[2.5rem] shadow-xl border-8 border-card overflow-hidden opacity-40 -rotate-6 hover:opacity-60 transition-all duration-300">
                 <img 
-                  src="/placeholder.svg" 
+                  src="/src/assets/towtruck.png" 
                   alt="App Screenshot" 
                   className="w-full h-full object-cover"
                 />
@@ -45,7 +45,7 @@ const AppPreview = () => {
               {/* Side phone 2 */}
               <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[250px] h-[500px] bg-card rounded-[2.5rem] shadow-xl border-8 border-card overflow-hidden opacity-40 rotate-6 hover:opacity-60 transition-all duration-300">
                 <img 
-                  src="/placeholder.svg" 
+                  src="/src/assets/emergency-mode.png" 
                   alt="App Screenshot" 
                   className="w-full h-full object-cover"
                 />
