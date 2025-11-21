@@ -85,7 +85,7 @@ const Hero = () => {
               />
               
               {/* Floating 3D cards */}
-              <div className="absolute top-10 right-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-primary/20 animate-float-3d" 
+              {/* <div className="absolute top-10 right-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-primary/20 animate-float-3d" 
                    style={{ 
                      animationDelay: "0.5s",
                      transform: "translateZ(50px)",
@@ -93,9 +93,9 @@ const Hero = () => {
                    }}>
                 <div className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Fast</div>
                 <div className="text-sm text-muted-foreground">Response</div>
-              </div>
+              </div> */}
               
-              <div className="absolute bottom-20 left-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-accent/20 animate-float-3d" 
+              {/* <div className="absolute bottom-20 left-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-accent/20 animate-float-3d" 
                    style={{ 
                      animationDelay: "0.7s",
                      transform: "translateZ(50px)",
@@ -103,7 +103,7 @@ const Hero = () => {
                    }}>
                 <div className="text-3xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">24/7</div>
                 <div className="text-sm text-muted-foreground">Support</div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
