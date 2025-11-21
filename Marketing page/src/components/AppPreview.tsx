@@ -27,7 +27,7 @@ const AppPreview = () => {
                   <div className="w-20 h-1 bg-muted rounded-full" />
                 </div>
                 <img 
-                  src="/placeholder.svg" 
+                  src="" 
                   alt="App Screenshot" 
                   className="w-full h-full object-cover"
                 />

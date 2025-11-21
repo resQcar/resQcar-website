@@ -30,7 +30,7 @@ const Hero = () => {
             </div>
             
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-              <span className="text-foreground">Mechanic-On-Demand:</span>
+              <span className="text-foreground">resQcar</span>
               <br />
               <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                 Help When Your Vehicle Needs It Most
