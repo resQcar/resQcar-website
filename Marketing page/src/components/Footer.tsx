@@ -19,7 +19,7 @@ const Footer = () => {
               {[
                 { icon: Facebook, href: "#" },
                 { icon: Twitter, href: "#" },
-                { icon: Instagram, href: "#" },
+                { icon: Instagram, href: "https://www.instagram.com/resqcar/?hl=en" },
                 { icon: Linkedin, href: "#" },
               ].map((social, index) => (
                 <a
@@ -77,7 +77,7 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <a href="mailto:support@mechanicondemand.lk" className="text-gray-400 hover:text-primary transition-colors duration-300">
-                  support@mechanicondemand.lk
+                  resqcar.lk@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -89,7 +89,7 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <span className="text-gray-400">
-                  SLIIT, Malabe<br />
+                  IIT, Colombo<br />
                   Sri Lanka
                 </span>
               </li>
@@ -101,7 +101,7 @@ const Footer = () => {
         <div className="border-t border-white/10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm">
-              © {currentYear} Mechanic-On-Demand. All rights reserved. SDGP Project.
+              © {currentYear} resQcar. All rights reserved. SDGP Project.
             </p>
             <div className="flex gap-6">
               <a href="#" className="text-gray-400 hover:text-primary text-sm transition-colors duration-300">
