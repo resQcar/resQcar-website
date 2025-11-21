@@ -58,7 +58,7 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold mb-1 text-foreground">Email</h4>
                   <a href="mailto:support@mechanicondemand.lk" className="text-muted-foreground hover:text-primary transition-colors">
-                    support@mechanicondemand.lk
+                    resQcar.lk@gmail.com
                   </a>
                 </div>
               </div>
@@ -82,7 +82,7 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold mb-1 text-foreground">Location</h4>
                   <p className="text-muted-foreground">
-                    SLIIT, Malabe<br />
+                    IIT, Colombo<br />
                     Sri Lanka
                   </p>
                 </div>
