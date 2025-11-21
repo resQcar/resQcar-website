@@ -101,11 +101,11 @@ const Team = () => {
         <div className="mt-16 text-center max-w-3xl mx-auto">
           <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-2xl p-8">
             <h3 className="text-2xl font-bold mb-4 text-foreground">
-              SDGP Project - 2024
+              SDGP Project - 2025
             </h3>
             <p className="text-muted-foreground leading-relaxed">
               This project was developed as part of the Software Development Group Project (SDGP) 
-              at SLIIT. Our goal was to create a comprehensive solution for vehicle assistance 
+              at IIT. Our goal was to create a comprehensive solution for vehicle assistance 
               in Sri Lanka, connecting vehicle owners with trusted mechanics and service providers.
             </p>
           </div>
