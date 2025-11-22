@@ -105,7 +105,7 @@ const AppPreview = () => {
             {/* Download buttons */}
             <div className="space-y-4 pt-6">
               <p className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-                Download Now
+                Coming soon
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button size="lg" className="group text-lg px-8 py-6 shadow-lg hover:shadow-xl">
