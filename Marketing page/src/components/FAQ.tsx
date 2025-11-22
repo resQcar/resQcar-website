@@ -28,10 +28,6 @@ const faqs = [
     answer: "We accept cash, mobile payments (iPay, eZ Cash, mCash), credit/debit cards, and digital wallet payments. All transactions are secure and you'll receive a digital receipt after each service.",
   },
   {
-    question: "Can I request specific spare parts?",
-    answer: "Absolutely! Through the app, you can request specific spare parts, and we'll connect you with suppliers who can deliver them. You can also ask the mechanic to bring commonly needed parts when they come to assist you.",
-  },
-  {
     question: "What if I'm not satisfied with the service?",
     answer: "Customer satisfaction is our priority. If you're not happy with the service, you can report it through the app. Our support team will investigate and take appropriate action. We also have a money-back guarantee for verified service quality issues.",
   },
