@@ -21,34 +21,54 @@ const AppPreview = () => {
               {/* Background glow */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-accent/20 to-primary/20 rounded-3xl blur-3xl" />
               
-              {/* Main phone */}
-              <div className="relative z-10 w-[300px] h-[600px] bg-card rounded-[3rem] shadow-2xl border-8 border-card overflow-hidden transform hover:scale-105 transition-transform duration-500">
-                <div className="absolute top-0 inset-x-0 h-8 bg-card flex items-center justify-center">
-                  <div className="w-20 h-1 bg-muted rounded-full" />
+              {/* Main phone - iPhone 16 Pro Max */}
+              <div className="relative z-10 w-[320px] h-[650px] bg-gradient-to-b from-gray-800 to-gray-900 rounded-[3.5rem] shadow-2xl border-[3px] border-gray-700 overflow-hidden transform hover:scale-105 transition-transform duration-500">
+                
+                
+                {/* Screen with slight bezel */}
+                <div className="absolute inset-[3px] rounded-[3.2rem] overflow-hidden bg-black">
+                  <img 
+                    src="/src/assets/dashbord.png" 
+                    alt="App Screenshot" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <img 
-                  src="/src/assets/dashbord.png" 
-                  alt="App Screenshot" 
-                  className="w-full h-full object-cover"
-                />
+
+                {/* Action Button (left side) */}
+                <div className="absolute left-0 top-[180px] w-[3px] h-[60px] bg-gray-700 rounded-r" />
+                
+                {/* Volume buttons (left side) */}
+                <div className="absolute left-0 top-[240px] w-[3px] h-[35px] bg-gray-700 rounded-r" />
+                <div className="absolute left-0 top-[285px] w-[3px] h-[35px] bg-gray-700 rounded-r" />
+                
+                {/* Power button (right side) */}
+                <div className="absolute right-0 top-[240px] w-[3px] h-[70px] bg-gray-700 rounded-l" />
               </div>
               
               {/* Side phone 1 */}
-              <div className="absolute left-0 top-1/2 -translate-y-1/2 w-[250px] h-[500px] bg-card rounded-[2.5rem] shadow-xl border-8 border-card overflow-hidden opacity-40 -rotate-6 hover:opacity-60 transition-all duration-300">
-                <img 
-                  src="/src/assets/mechanics.png" 
-                  alt="App Screenshot" 
-                  className="w-full h-full object-cover"
-                />
+              <div className="absolute left-0 top-1/2 -translate-y-1/2 w-[270px] h-[550px] bg-gradient-to-b from-gray-800 to-gray-900 rounded-[3rem] shadow-xl border-[3px] border-gray-700 overflow-hidden opacity-40 -rotate-6 hover:opacity-60 transition-all duration-300">
+               
+                
+                <div className="absolute inset-[3px] rounded-[2.8rem] overflow-hidden bg-black">
+                  <img 
+                    src="/src/assets/mechanics.png" 
+                    alt="App Screenshot" 
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
               
               {/* Side phone 2 */}
-              <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[250px] h-[500px] bg-card rounded-[2.5rem] shadow-xl border-8 border-card overflow-hidden opacity-40 rotate-6 hover:opacity-60 transition-all duration-300">
-                <img 
-                  src="/src/assets/emergency-mode.png" 
-                  alt="App Screenshot" 
-                  className="w-full h-full object-cover"
-                />
+              <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[270px] h-[550px] bg-gradient-to-b from-gray-800 to-gray-900 rounded-[3rem] shadow-xl border-[3px] border-gray-700 overflow-hidden opacity-40 rotate-6 hover:opacity-60 transition-all duration-300">
+    
+                
+                <div className="absolute inset-[3px] rounded-[2.8rem] overflow-hidden bg-black">
+                  <img 
+                    src="/src/assets/emergency-mode.png" 
+                    alt="App Screenshot" 
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
