@@ -36,7 +36,7 @@ const AppPreview = () => {
               {/* Side phone 1 */}
               <div className="absolute left-0 top-1/2 -translate-y-1/2 w-[250px] h-[500px] bg-card rounded-[2.5rem] shadow-xl border-8 border-card overflow-hidden opacity-40 -rotate-6 hover:opacity-60 transition-all duration-300">
                 <img 
-                  src="/src/assets/towtruck.png" 
+                  src="/src/assets/mechanics.png" 
                   alt="App Screenshot" 
                   className="w-full h-full object-cover"
                 />
