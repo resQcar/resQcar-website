@@ -68,7 +68,7 @@ const Hero = () => {
                 <div className="text-sm text-muted-foreground">Availability</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-primary">5000+</div>
+                <div className="text-3xl font-bold text-primary">500+</div>
                 <div className="text-sm text-muted-foreground">Happy Customers</div>
               </div>
             </div>
@@ -93,7 +93,7 @@ const Hero = () => {
                    }}>
                 <div className="text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Fast</div>
                 <div className="text-sm text-muted-foreground">Response</div>
-              </div> */}
+              </div> }
               
               {/* <div className="absolute bottom-20 left-10 bg-card/90 backdrop-blur-xl p-6 rounded-2xl shadow-hover border border-accent/20 animate-float-3d" 
                    style={{ 

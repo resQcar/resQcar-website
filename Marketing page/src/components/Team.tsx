@@ -5,37 +5,43 @@ const teamMembers = [
     name: "Imanjith Waniganayaka",
     role: "Project Lead & Backend Developer",
     avatar: "IW",
-    linkedin: "www.linkedin.com/in/imanjith-waniganayaka",
+    linkedin: "https://www.linkedin.com/in/imanjith-waniganayaka",
+    email: "mailto:imanjithnejan@gmail.com", 
   },
   {
     name: "Shehan Joel",
     role: "Frontend Developer & UI/UX",
     avatar: "SJ",
     linkedin: "https://www.linkedin.com/in/shehan-joel/",
+    email: "mailto:shehanpeiris26214@gmail.com",
   },
   {
     name: "Shevon Tharaka",
     role: "Mobile App Developer",
     avatar: "ST",
     linkedin: "https://www.linkedin.com/in/shevon-tharaka-92989b267/",
+    email: "#",
   },
   {
     name: "Sharinda Nicol",
     role: "Database & API Architect",
     avatar: "SN",
-    linkedin: "#",
+    linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
+    email: "#",
   },
   {
     name: "Supuni Jayarathna",
     role: "QA & Testing Lead",
     avatar: "SJ",
-    linkedin: "#",
+    linkedin: "https://www.linkedin.com/in/supuni-kaushalya-9140a12a6/",
+    email: "#",
   },
   {
     name: "Devindi Rathuge",
     role: "DevOps & Deployment",
     avatar: "DR",
     linkedin: "#",
+    email: "#",
   },
 ];
 
@@ -72,9 +78,7 @@ const Team = () => {
               <h3 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors duration-300">
                 {member.name}
               </h3>
-              <p className="text-muted-foreground mb-6">
-                {member.role}
-              </p>
+              <p className="text-muted-foreground mb-6">{member.role}</p>
 
               {/* Social links */}
               <div className="flex gap-3 justify-center">
@@ -86,8 +90,10 @@ const Team = () => {
                 >
                   <Linkedin className="w-5 h-5" />
                 </a>
+
+                
                 <a
-                  href="#"
+                  href={member.email}
                   className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300 hover:scale-110"
                 >
                   <Mail className="w-5 h-5" />
@@ -100,12 +106,10 @@ const Team = () => {
         {/* Project info */}
         <div className="mt-16 text-center max-w-3xl mx-auto">
           <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-2xl p-8">
-            <h3 className="text-2xl font-bold mb-4 text-foreground">
-              SDGP Project - 2025
-            </h3>
+            <h3 className="text-2xl font-bold mb-4 text-foreground">SDGP Project - 2025</h3>
             <p className="text-muted-foreground leading-relaxed">
-              This project was developed as part of the Software Development Group Project (SDGP) 
-              at IIT. Our goal was to create a comprehensive solution for vehicle assistance 
+              This project was developed as part of the Software Development Group Project (SDGP)
+              at IIT. Our goal was to create a comprehensive solution for vehicle assistance
               in Sri Lanka, connecting vehicle owners with trusted mechanics and service providers.
             </p>
           </div>
