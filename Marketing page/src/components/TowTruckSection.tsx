@@ -93,7 +93,7 @@ const TowTruckSection = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="text-center bg-gradient-to-r from-primary to-accent rounded-3xl p-12 text-white">
+        {/* <div className="text-center bg-gradient-to-r from-primary to-accent rounded-3xl p-12 text-white">
           <h3 className="text-3xl lg:text-4xl font-bold mb-4">
             Need Emergency Assistance?
           </h3>
@@ -103,7 +103,7 @@ const TowTruckSection = () => {
           <Button size="lg" variant="secondary" className="text-lg px-8 py-6 shadow-xl hover:shadow-2xl">
             Get the App Now
           </Button>
-        </div>
+        </div> */}
       </div>
     </section>
   );
