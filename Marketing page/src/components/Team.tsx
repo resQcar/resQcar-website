@@ -27,7 +27,7 @@ const teamMembers = [
     role: "Database & API Architect",
     image: "/src/assets/Team/sharinda.jpg", 
     linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
-    email: "#",
+    email: "nicolfernando515@gmail.com",
   },
   {
     name: "Supuni Jayarathna",
