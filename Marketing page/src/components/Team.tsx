@@ -4,43 +4,43 @@ const teamMembers = [
   {
     name: "Imanjith Waniganayaka",
     role: "Project Lead & Backend Developer",
-    avatar: "IW",
+    image: "/src/assets/Team/imanjith.png", 
     linkedin: "https://www.linkedin.com/in/imanjith-waniganayaka",
     email: "mailto:imanjithnejan@gmail.com", 
   },
   {
     name: "Shehan Joel",
     role: "Frontend Developer & UI/UX",
-    avatar: "SJ",
+    image: "/src/assets/Team/shehan.jpg", 
     linkedin: "https://www.linkedin.com/in/shehan-joel/",
     email: "mailto:shehanpeiris26214@gmail.com",
   },
   {
     name: "Shevon Tharaka",
     role: "Mobile App Developer",
-    avatar: "ST",
+    image: "/src/assets/Team/shevon.png", 
     linkedin: "https://www.linkedin.com/in/shevon-tharaka-92989b267/",
     email: "#",
   },
   {
     name: "Sharinda Nicol",
     role: "Database & API Architect",
-    avatar: "SN",
+    image: "/src/assets/Team/sharinda.jpg", 
     linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
     email: "#",
   },
   {
     name: "Supuni Jayarathna",
     role: "QA & Testing Lead",
-    avatar: "SJ",
+    image: "/src/assets/Team/", 
     linkedin: "https://www.linkedin.com/in/supuni-kaushalya-9140a12a6/",
-    email: "#",
+    email: "mailto:supuni2006k@gmail.com",
   },
   {
     name: "Devindi Rathuge",
     role: "DevOps & Deployment",
-    avatar: "DR",
-    linkedin: "#",
+    image: "/src/assets/Team/devindi.jpg", 
+    linkedin: "https://www.linkedin.com/in/devindi-rathuge/",
     email: "#",
   },
 ];
@@ -65,10 +65,14 @@ const Team = () => {
               className="group bg-card rounded-2xl p-8 shadow-card hover:shadow-hover transition-all duration-300 hover:-translate-y-3 text-center"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              {/* Avatar */}
+              {/* Avatar Image */}
               <div className="relative inline-block mb-6">
-                <div className="w-32 h-32 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold text-3xl group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  {member.avatar}
+                <div className="w-32 h-32 rounded-full overflow-hidden bg-gradient-to-br from-primary to-accent group-hover:scale-110 transition-transform duration-300 shadow-lg ring-4 ring-background">
+                  <img
+                    src={member.image}
+                    alt={member.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 {/* Online indicator */}
                 <div className="absolute bottom-2 right-2 w-6 h-6 bg-green-500 rounded-full border-4 border-card" />
