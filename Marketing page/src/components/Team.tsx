@@ -1,47 +1,47 @@
-import { Linkedin, Mail } from "lucide-react";
+import { Linkedin, Github } from "lucide-react";
 
 const teamMembers = [
   {
     name: "Imanjith Waniganayaka",
     role: "Project Lead & Backend Developer",
-    image: "/src/assets/Team/imanjith.png", 
+    image: "/src/assets/Team/imanjith.png",
     linkedin: "https://www.linkedin.com/in/imanjith-waniganayaka",
-    email: "mailto:imanjithnejan@gmail.com", 
+    github: "https://github.com/ImanjithWaniganayaka", 
   },
   {
     name: "Shehan Joel",
     role: "Frontend Developer & UI/UX",
-    image: "/src/assets/Team/shehan.jpg", 
+    image: "/src/assets/Team/shehan.jpg",
     linkedin: "https://www.linkedin.com/in/shehan-joel/",
-    email: "mailto:shehanpeiris26214@gmail.com",
+    github: "https://github.com/Shehan-j",
   },
   {
     name: "Shevon Tharaka",
     role: "Mobile App Developer",
-    image: "/src/assets/Team/shevon.png", 
+    image: "/src/assets/Team/shevon.png",
     linkedin: "https://www.linkedin.com/in/shevon-tharaka-92989b267/",
-    email: "#",
+    github: "#",
   },
   {
     name: "Sharinda Nicol",
     role: "Database & API Architect",
-    image: "/src/assets/Team/sharinda.jpg", 
+    image: "/src/assets/Team/sharinda.jpg",
     linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
-    email: "nicolfernando515@gmail.com",
+    github: "https://github.com/sharindanic",
   },
   {
     name: "Supuni Jayarathna",
     role: "QA & Testing Lead",
-    image: "/src/assets/Team/", 
+    image: "/src/assets/Team/supuni.jpg",
     linkedin: "https://www.linkedin.com/in/supuni-kaushalya-9140a12a6/",
-    email: "mailto:supuni2006k@gmail.com",
+    github: "https://github.com/supuni2006",
   },
   {
     name: "Devindi Rathuge",
     role: "DevOps & Deployment",
-    image: "/src/assets/Team/devindi.jpg", 
+    image: "/src/assets/Team/devindi.jpg",
     linkedin: "https://www.linkedin.com/in/devindi-rathuge/",
-    email: "#",
+    github: "https://github.com/rathugedn",
   },
 ];
 
@@ -74,11 +74,10 @@ const Team = () => {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                {/* Online indicator */}
+
                 <div className="absolute bottom-2 right-2 w-6 h-6 bg-green-500 rounded-full border-4 border-card" />
               </div>
 
-              {/* Info */}
               <h3 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors duration-300">
                 {member.name}
               </h3>
@@ -95,19 +94,19 @@ const Team = () => {
                   <Linkedin className="w-5 h-5" />
                 </a>
 
-                
                 <a
-                  href={member.email}
+                  href={member.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300 hover:scale-110"
                 >
-                  <Mail className="w-5 h-5" />
+                  <Github className="w-5 h-5" />
                 </a>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Project info */}
         <div className="mt-16 text-center max-w-3xl mx-auto">
           <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-2xl p-8">
             <h3 className="text-2xl font-bold mb-4 text-foreground">SDGP Project - 2025</h3>
