@@ -41,7 +41,7 @@ const teamMembers = [
     role: "DevOps & Deployment",
     image: "/src/assets/Team/devindi.jpg",
     linkedin: "https://www.linkedin.com/in/devindi-rathuge/",
-    github: "https://github.com/rathugedn",
+    github: "https://github.com/devindi.jpeg",
   },
 ];
 
