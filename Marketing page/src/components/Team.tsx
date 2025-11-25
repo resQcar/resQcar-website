@@ -1,49 +1,57 @@
 import { Linkedin, Github } from "lucide-react";
+import imanjith from "@/assets/Team/imanjith.png";
+import shehan from "@/assets/Team/shehan.jpg";
+import shevon from "@/assets/Team/shevon.png";
+import nicol from "@/assets/Team/nicol.jpeg";
+import supuni from "@/assets/Team/supuni.jpg";
+import devindi from "@/assets/Team/devindi.jpeg";
+
 
 const teamMembers = [
   {
     name: "Imanjith Waniganayaka",
     role: "Project Lead & Backend Developer",
-    image: "/src/assets/Team/imanjith.png",
+    image: imanjith,
     linkedin: "https://www.linkedin.com/in/imanjith-waniganayaka",
-    github: "https://github.com/ImanjithWaniganayaka", 
+    github: "https://github.com/ImanjithWaniganayaka",
   },
   {
     name: "Shehan Joel",
     role: "Frontend Developer & UI/UX",
-    image: "/src/assets/Team/shehan.jpg",
+    image: shehan,
     linkedin: "https://www.linkedin.com/in/shehan-joel/",
     github: "https://github.com/Shehan-j",
   },
   {
     name: "Shevon Tharaka",
     role: "Mobile App Developer",
-    image: "/src/assets/Team/shevon.png",
+    image: shevon,
     linkedin: "https://www.linkedin.com/in/shevon-tharaka-92989b267/",
     github: "#",
   },
   {
     name: "Sharinda Nicol",
     role: "Database & API Architect",
-    image: "/src/assets/Team/nicol.jpeg",
+    image: nicol,
     linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
     github: "https://github.com/sharindanic",
   },
   {
     name: "Supuni Jayarathna",
     role: "QA & Testing Lead",
-    image: "/src/assets/Team/supuni.jpg",
+    image: supuni,
     linkedin: "https://www.linkedin.com/in/supuni-kaushalya-9140a12a6/",
     github: "https://github.com/supuni2006",
   },
   {
     name: "Devindi Rathuge",
     role: "DevOps & Deployment",
-    image: "/src/assets/Team/devindi.jpeg",
+    image: devindi,
     linkedin: "https://www.linkedin.com/in/devindi-rathuge/",
     github: "https://github.com/rathugedn",
   },
 ];
+
 
 const Team = () => {
   return (
