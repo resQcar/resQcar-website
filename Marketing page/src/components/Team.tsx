@@ -39,9 +39,9 @@ const teamMembers = [
   {
     name: "Devindi Rathuge",
     role: "DevOps & Deployment",
-    image: "/src/assets/Team/devindi.jpg",
+    image: "/src/assets/Team/devindi.jpeg",
     linkedin: "https://www.linkedin.com/in/devindi-rathuge/",
-    github: "https://github.com/devindi.jpeg",
+    github: "https://github.com/rathugedn",
   },
 ];
 
