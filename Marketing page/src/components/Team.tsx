@@ -25,7 +25,7 @@ const teamMembers = [
   {
     name: "Sharinda Nicol",
     role: "Database & API Architect",
-    image: "/src/assets/Team/sharinda.jpg",
+    image: "/src/assets/Team/nicol.jpeg",
     linkedin: "https://www.linkedin.com/in/nicol-fernando-ba7876328/",
     github: "https://github.com/sharindanic",
   },
