@@ -1,7 +1,7 @@
 import { Linkedin, Github } from "lucide-react";
 import imanjith from "@/assets/Team/imanjith.png";
 import shehan from "@/assets/Team/shehan.jpg";
-import shevon from "@/assets/Team/shevon.png";
+import shevon from "@/assets/Team/shevon.jpg";
 import nicol from "@/assets/Team/nicol.jpeg";
 import supuni from "@/assets/Team/supuni.jpg";
 import devindi from "@/assets/Team/devindi.jpeg";
