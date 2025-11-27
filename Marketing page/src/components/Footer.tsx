@@ -18,7 +18,6 @@ const Footer = () => {
             <div className="flex gap-3">
               {[
                 { icon: Facebook, href: "https://web.facebook.com/profile.php?id=61584011527076" },
-                { icon: Twitter, href: "#" },
                 { icon: Instagram, href: "https://www.instagram.com/resqcar/?hl=en" },
                 { icon: Linkedin, href: "https://www.linkedin.com/company/resqcar" },
               ].map((social, index) => (
