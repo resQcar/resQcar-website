@@ -70,7 +70,7 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold mb-1 text-foreground">Phone</h4>
                   <a href="tel:+94112345678" className="text-muted-foreground hover:text-primary transition-colors">
-                    +94 11 234 5678
+                    +94 72 328 8504
                   </a>
                 </div>
               </div>
