@@ -1,7 +1,7 @@
 # Mechanic-On-Demand 🚗🔧  
 *A location-based emergency mechanic and roadside assistance mobile application.*
 
-🔗 Live Demo: Not hosted yet
+🔗 Live Demo: https://resqcar.vercel.app/
 
 ---
 
