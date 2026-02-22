@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Download, Apple, Smartphone } from "lucide-react";
 
-// ✅ Import your images
+// Import your images
 import dashboard from "@/assets/dashbord.png";
 import mechanics from "@/assets/mechanics.png";
 import emergency from "@/assets/emergency-mode.png";
