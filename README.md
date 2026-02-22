@@ -67,7 +67,7 @@ This project includes the **marketing page**, **Flutter mobile UI**, **Spring Bo
 - ✔️ UI planning started  
 - ✔️ Backend architecture finalized  
 - ✔️ Wireframes and diagrams planned  
-- ⏳ Flutter screens development  
+- ✔️ Flutter screens development  
 - ⏳ API endpoint implementation  
 - ⏳ Database + PostGIS setup  
 
