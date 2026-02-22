@@ -44,7 +44,7 @@ This project includes the **marketing page**, **Flutter mobile UI**, **Spring Bo
 - Animated sections + hover effects 
 
 ### **Backend**
-- Java + Spring Boot  
+- Node.js / nestjs  
 - REST API endpoints (user, jobs, garages, mechanics)  
 - JWT authentication  
 - Redis / WebSockets (optional for real-time updates)
@@ -95,7 +95,7 @@ Supervisor: **Ms. Nilakshi**
 ---
 
 ## 📬 Contact  
-Official website (marketing page): *under development*  
+Official website (marketing page): *www.resqcar.com/*  
 More screenshots and UI previews will be added soon.
 
 ---
