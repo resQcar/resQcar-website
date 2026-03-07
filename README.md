@@ -1,4 +1,4 @@
-# Mechanic-On-Demand 🚗🔧  
+# resQcar 🚗🔧  
 *A location-based emergency mechanic and roadside assistance mobile application.*
 
 🔗 Live Demo: www.resqcar.com/
