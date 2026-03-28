@@ -10,22 +10,26 @@ import Testimonials from "@/components/Testimonials";
 import Team from "@/components/Team";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import BackToTop from "@/components/BackToTop";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <Hero />
-      <HowItWorks />
-      <Features />
-      <WhyChooseUs />
-      <Partners />
-      <TowTruckSection />
-      <AppPreview />
-      <FAQ />
-      <Testimonials />
-      <Team />
-      <Contact />
+      <Navbar />
+      <section id="home"><Hero /></section>
+      <section id="how-it-works"><HowItWorks /></section>
+      <section id="features"><Features /></section>
+      <section id="why-choose-us"><WhyChooseUs /></section>
+      <section id="partners"><Partners /></section>
+      <section id="tow-truck"><TowTruckSection /></section>
+      <section id="app-preview"><AppPreview /></section>
+      <section id="faq"><FAQ /></section>
+      <section id="testimonials"><Testimonials /></section>
+      <section id="team"><Team /></section>
+      <section id="contact"><Contact /></section>
       <Footer />
+      <BackToTop />
     </div>
   );
 };
