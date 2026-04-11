@@ -1,102 +1,86 @@
-# resQcar 🚗🔧  
-*A location-based emergency mechanic and roadside assistance mobile application.*
+# resQcar
 
-🔗 Live Demo: www.resqcar.com/
+A location-based emergency mechanic and roadside assistance mobile application built for Sri Lanka.
 
----
-
-## 🌟 Overview
-
-Mechanic-On-Demand is a mobile application designed to instantly connect stranded vehicle owners with the **nearest available mechanic or garage**. The system uses **geolocation**, **real-time matching**, and a **clean UI** to provide fast, reliable roadside support anywhere in Sri Lanka.
-
-This project includes the **marketing page**, **Flutter mobile UI**, **Spring Boot backend**, real-time features, and the full system design we planned.
+Live site: www.resqcar.com
 
 ---
 
-## 🎯 Purpose of the App
+## Overview
 
-- Help users quickly find a mechanic during emergencies.
-- Match the user with the *closest* mechanic/garage using PostGIS.
-- Provide seamless communication between customer, mechanic, and garage.
-- Support tow-truck requests, fuel delivery, spare parts, and more.
-- Create a modern, professional mobile experience with minimal waiting time.
+resQcar connects stranded vehicle owners with the nearest available mechanic or garage using geolocation and real-time matching. The platform supports breakdown assistance, tow-truck booking, fuel delivery, and spare parts requests.
+
+This repository contains the marketing page, with the Flutter mobile UI and Spring Boot backend maintained separately.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-- 📍 **Real-Time Location Matching:** PostGIS + backend algorithm selects closest garage/mechanic.  
-- 🔔 **Instant Alerts:** User receives notifications when a mechanic accepts the job.  
-- 🛠 **Service Types:** Repairs, towing, fuel delivery, spare parts pickup, etc.  
-- 👨‍🔧 **Mechanic/Garage Portal:** Accept/decline jobs, availability toggles.  
-- 🔐 **Authentication:** JWT-based secure login for users, garages, and mechanics.  
-- 🎨 **Marketing Page:** Colorful, animated TypeScript-based webpage created with Lovable.  
-- 📱 **Mobile UI:** Flutter screens for request flow, tracking, and profile pages.  
+- **Real-Time Location Matching** — PostGIS-powered backend selects the closest available mechanic or garage.
+- **Instant Alerts** — Users receive notifications the moment a mechanic accepts a job.
+- **Service Types** — Repairs, towing, fuel delivery, spare parts, and vehicle diagnostics.
+- **Mechanic and Garage Portal** — Accept or decline jobs, toggle availability.
+- **Authentication** — JWT-based secure login for users, garages, and mechanics.
+- **Marketing Page** — Animated landing page built with React, TypeScript, and Tailwind CSS.
+- **Mobile UI** — Flutter screens covering the full request, tracking, and profile flow.
 
 ---
 
-## 🏗️ Technologies Used
+## Technologies
 
-### **Frontend**
+### Frontend (Marketing Page)
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+
+### Mobile
 - Flutter (Dart)
-- TypeScript (for marketing page)
-- Responsive UI components  
-- Animated sections + hover effects 
 
-### **Backend**
-- Node.js / nestjs  
-- REST API endpoints (user, jobs, garages, mechanics)  
-- JWT authentication  
-- Redis / WebSockets (optional for real-time updates)
-- Firebase for authentication
-   
+### Backend
+- Node.js / NestJS
+- REST API (users, jobs, garages, mechanics)
+- JWT authentication
+- Firebase authentication
+- WebSockets for real-time updates
 
-### **Database & Mapping**
-- PostgreSQL  
-- PostGIS for geospatial calculations  
-- Nearest-garage matching logic  
-- Garage & mechanic availability database  
-
+### Database
+- PostgreSQL
+- PostGIS for geospatial queries
 
 ---
 
-## 📌 Current Progress  
-- ✔️ Marketing page (in progress – contact section & screenshots coming soon)  
-- ✔️ README created  
-- ✔️ Project folder structured  
-- ✔️ UI planning started  
-- ✔️ Backend architecture finalized  
-- ✔️ Wireframes and diagrams planned  
-- ✔️ Flutter screens development  
-- ⏳ API endpoint implementation  
-- ⏳ Database + PostGIS setup  
+## Project Status
+
+- Marketing page — complete
+- Flutter mobile UI — in development
+- Backend API endpoints — in development
+- Database and PostGIS setup — in development
+- Payment integration — planned
+- In-app chat — planned
 
 ---
 
-## 💡 Future Enhancements  
-- Real-time mechanic route tracking  
-- Payment integration (Stripe / other)  
-- In-app chat system  
-- Ratings & reviews  
-- Emergency priority mode  
+## Team
+
+- Imanjith Waniganayaka
+- Shehan Joel Peiris
+- Shevon Tharaka
+- Supuni Jayarathne
+- Devindi Nethmini Rathuge
+- Sharinda Nicol
+
+Supervisor: Ms. Nilakshi
 
 ---
 
-## 👥 Project Team  
-- **Imanjith Waniganayaka**
-- **Shehan Joel Peiris**
-- **Shevon Tharaka**
-- **Supuni Jayarathne**
-- **Devindi Nethmini Rathuge**  
-- **Sharinda Nicol**
+## Contact
 
-Supervisor: **Ms. Nilakshi**
+Email: resqcar.lk@gmail.com  
+Phone: +94 72 328 8504  
+Location: IIT, Colombo, Sri Lanka
 
 ---
 
-## 📬 Contact  
-Official website (marketing page): *www.resqcar.com/*  
-More screenshots and UI previews will be added soon.
-
----
-CS-147
+CS-147 — SDGP Project 2025
