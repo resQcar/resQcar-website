@@ -119,6 +119,16 @@ export default {
             transform: "rotateY(360deg) rotateX(360deg)",
           },
         },
+        "fade-in": {
+          from: {
+            opacity: "0",
+            transform: "translateY(16px)",
+          },
+          to: {
+            opacity: "1",
+            transform: "translateY(0)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -127,6 +137,7 @@ export default {
         "glow-pulse": "glow-pulse 3s ease-in-out infinite",
         "slide-up-3d": "slide-up-3d 0.6s ease-out",
         "rotate-3d": "rotate-3d 20s linear infinite",
+        "fade-in": "fade-in 0.6s ease-out both",
       },
     },
   },
