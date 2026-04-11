@@ -1,88 +1,117 @@
-Mechanic-On-Demand — Marketing Page 🚗✨
+# resQcar — Marketing Page
 
-**Overview**
-This repository contains the official Marketing Page for the Mechanic-On-Demand mobile application.
-It serves as the public landing page that introduces the concept, explains key features, and showcases the service vision. The page is still in an ongoing development stage, with future enhancements planned. 🛠️
+The official marketing and landing page for the resQcar mobile application.
 
-**Current Features ⭐**
-Modern UI Layout 
-  Clean hero banner with a strong headline and supporting text
-  Simple navigation bar
-  Clearly separated sections for easy scrolling and readability
+---
 
-**Feature Highlights Section**
-The marketing page includes a structured overview of the core app capabilities:
-  🔧 On-demand mechanics
-  🚨 Roadside assistance
-  🚚 Tow truck service
-  📍 Real-time location-based support
-  🛒 Garage and spare-parts accessibility
+## Overview
 
-Each feature is represented through visually balanced cards and subtle hover styling.
+This is a single-page marketing site that introduces resQcar, explains the key features, showcases the team, and provides contact information. It is built with React, TypeScript, Vite, and Tailwind CSS.
 
-**How-It-Works Section 🔄**
-A simplified step-by-step explanation of how users interact with the mobile app:
+---
 
-📲 Make a request
+## Tech Stack
 
-👨‍🔧 Get connected with the nearest mechanic
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- Lucide React (icons)
+- Sonner (toast notifications)
 
-🛰️ Track the service in real-time
+---
 
-🚘 Receive assistance on-site
+## Project Structure
 
-**Team Section 👥**
-
-A professionally displayed team row showcasing the members behind the development of the Mechanic-On-Demand system.
-
-**Footer (In Progress) 📌**
-
-A basic footer layout currently exists.
-Contact details, social links, and additional navigation elements will be added soon.
-
-**Upcoming Additions (Work in Progress) 🧱**
-
-📱 Mobile app interface screenshots
-
-✉️ Contact information section
-
-🔗 Social media links
-
-🎨 Enhanced visual transitions
-
-**Technologies Used 🧰**
-
-HTML5
-
-CSS3
-
-JavaScript
-
-TypeScript
-
-**#Project Structure 📂**
-
-marketing-page/
-│
+```
+Marketing page/
 ├── public/
-│   ├── images/
-│   └── assets/
-│
+│   ├── favicon.ico
+│   └── robots.txt
 ├── src/
-│   ├── index.html
-│   ├── styles.css
-│   ├── script.js
-│   └── main.ts
-│
-└── README.md
+│   ├── assets/          # Images and team photos
+│   ├── components/      # Page sections and UI components
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── HowItWorks.tsx
+│   │   ├── Features.tsx
+│   │   ├── WhyChooseUs.tsx
+│   │   ├── Partners.tsx
+│   │   ├── TowTruckSection.tsx
+│   │   ├── AppPreview.tsx
+│   │   ├── FAQ.tsx
+│   │   ├── Testimonials.tsx
+│   │   ├── Team.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Footer.tsx
+│   │   ├── BackToTop.tsx
+│   │   └── ui/          # shadcn/ui base components
+│   ├── pages/
+│   │   ├── Index.tsx
+│   │   └── NotFound.tsx
+│   ├── hooks/
+│   ├── lib/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── index.html
+├── tailwind.config.ts
+├── vite.config.ts
+└── package.json
+```
 
-**How to Run the Project ▶️**
-Clone or download the repository
-Open the index.html file in any web browser
-Ensure the public/ folder remains in the correct relative path
-No installation or server setup required
+---
 
-**Project Status 🚧**
+## Getting Started
 
-The marketing page is actively being developed.
-The current version provides the branding foundation, with more visual improvements and informational content planned soon.
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview the production build
+
+```bash
+npm run preview
+```
+
+---
+
+## Sections
+
+| Section | Description |
+|---|---|
+| Hero | Main banner with headline, stats, and CTA buttons |
+| How It Works | Four-step breakdown of the service flow |
+| Features | Core app capabilities displayed as feature cards |
+| Why Choose Us | Key benefits with supporting visuals |
+| Partners | Verified partner garages and service providers |
+| Tow Truck and Emergency | Tow truck booking and coming-soon services |
+| App Preview | Phone mockups showing the mobile app screens |
+| FAQ | Accordion-style frequently asked questions |
+| Testimonials | Customer reviews with carousel navigation |
+| Team | Team member profiles with LinkedIn and GitHub links |
+| Contact | Contact form and contact details |
+| Footer | Navigation, social links, and legal links |
+
+---
+
+## Contact
+
+Email: resqcar.lk@gmail.com  
+Phone: +94 72 328 8504  
+Location: IIT, Colombo, Sri Lanka
