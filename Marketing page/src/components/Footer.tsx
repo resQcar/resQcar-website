@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              Mechanic-On-Demand
+              resQcar
             </h3>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Sri Lanka's premier vehicle assistance platform connecting you with trusted mechanics 24/7.
@@ -75,13 +75,13 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                <a href="mailto:support@mechanicondemand.lk" className="text-gray-400 hover:text-primary transition-colors duration-300">
+                <a href="mailto:resqcar.lk@gmail.com" className="text-gray-400 hover:text-primary transition-colors duration-300">
                   resqcar.lk@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                <a href="tel:+94112345678" className="text-gray-400 hover:text-primary transition-colors duration-300">
+                <a href="tel:+94723288504" className="text-gray-400 hover:text-primary transition-colors duration-300">
                   +94 72 328 8504
                 </a>
               </li>

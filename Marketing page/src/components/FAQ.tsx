@@ -73,7 +73,11 @@ const FAQ = () => {
           <p className="text-muted-foreground mb-6">
             Our support team is here to help you 24/7
           </p>
-          <Button size="lg" className="shadow-lg hover:shadow-xl">
+          <Button
+            size="lg"
+            className="shadow-lg hover:shadow-xl"
+            onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+          >
             Contact Support
           </Button>
         </div>
